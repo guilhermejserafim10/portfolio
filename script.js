@@ -52,6 +52,9 @@ const filtrosCertificados = document.querySelectorAll(
 const cardsCertificados = document.querySelectorAll(
   ".card-certificado"
 );
+const statusFiltrosCertificados = document.querySelector(
+  "#certificados-status"
+);
 
 if (filtrosCertificados.length > 0) {
 
@@ -111,6 +114,18 @@ if (filtrosCertificados.length > 0) {
         card.hidden = !exibir;
 
       });
+
+      if (statusFiltrosCertificados) {
+        const quantidadeVisivel = Array.from(cardsCertificados)
+          .filter(card => !card.hidden)
+          .length;
+        const substantivo = quantidadeVisivel === 1
+          ? "certificado encontrado"
+          : "certificados encontrados";
+
+        statusFiltrosCertificados.textContent =
+          `${quantidadeVisivel} ${substantivo}.`;
+      }
 
 
       /* ATUALIZAR ANIMAÇÕES */

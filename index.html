@@ -90,6 +90,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
 
   <!-- CABEÇALHO -->
   <header class="hero animar">
@@ -141,7 +142,7 @@
   <nav class="menu" aria-label="Navegação principal">
     <div class="container">
 
-      <a href="index.html">Início</a>
+      <a href="index.html" aria-current="page">Início</a>
 
       <a href="projetos.html">Projetos</a>
 
@@ -156,7 +157,7 @@
     </div>
   </nav>
 
-  <main>
+  <main id="main-content" tabindex="-1">
 
   <!-- SOBRE -->
   <section id="sobre" class="secao animar">
@@ -395,7 +396,7 @@
 
       <p>Desenvolvido com HTML, CSS e JavaScript</p>
 
-      <p>Versão 1.13.0</p>
+      <p>Versão 1.13.1</p>
 
     </div>
   </footer>

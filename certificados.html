@@ -43,6 +43,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
 
   <!-- CABEÇALHO -->
   <header class="hero animar">
@@ -81,7 +82,7 @@
 
       <a href="experiencias.html">Experiências</a>
 
-      <a href="certificados.html">Certificados</a>
+      <a href="certificados.html" aria-current="page">Certificados</a>
 
       <a href="relatorios.html">Relatórios</a>
 
@@ -90,7 +91,7 @@
     </div>
   </nav>
 
-  <main>
+  <main id="main-content" tabindex="-1">
 
   <!-- CERTIFICADOS -->
   <section id="certificados" class="secao animar">
@@ -107,7 +108,8 @@
           type="button"
           class="filtro-certificado ativo"
           data-filtro="todos"
-          aria-pressed="true">
+          aria-pressed="true"
+          aria-controls="lista-certificados">
           Todos (<span class="contador">4</span>)
         </button>
 
@@ -115,7 +117,8 @@
           type="button"
           class="filtro-certificado"
           data-filtro="tecnologia"
-          aria-pressed="false">
+          aria-pressed="false"
+          aria-controls="lista-certificados">
           Tecnologia (<span class="contador">2</span>)
         </button>
 
@@ -123,7 +126,8 @@
           type="button"
           class="filtro-certificado"
           data-filtro="financas"
-          aria-pressed="false">
+          aria-pressed="false"
+          aria-controls="lista-certificados">
           Finanças (<span class="contador">1</span>)
         </button>
 
@@ -131,14 +135,17 @@
           type="button"
           class="filtro-certificado"
           data-filtro="desenvolvimento-pessoal"
-          aria-pressed="false">
+          aria-pressed="false"
+          aria-controls="lista-certificados">
           Desenvolvimento pessoal (<span class="contador">1</span>)
         </button>
 
       </div>
 
+      <p id="certificados-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+
       <!-- GRID DE CERTIFICADOS -->
-      <div class="grid-certificados">
+      <div id="lista-certificados" class="grid-certificados">
 
         <!-- LÓGICA DE PROGRAMAÇÃO -->
         <div class="card card-certificado animar"
@@ -265,7 +272,7 @@
 
       <p>Desenvolvido com HTML, CSS e JavaScript</p>
 
-      <p>Versão 1.13.0</p>
+      <p>Versão 1.13.1</p>
 
     </div>
   </footer>

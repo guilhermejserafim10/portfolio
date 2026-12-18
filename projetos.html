@@ -43,6 +43,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
 
   <!-- CABEÇALHO -->
   <header class="hero animar">
@@ -77,7 +78,7 @@
 
       <a href="index.html">Início</a>
 
-      <a href="projetos.html">Projetos</a>
+      <a href="projetos.html" aria-current="page">Projetos</a>
 
       <a href="experiencias.html">Experiências</a>
 
@@ -90,7 +91,7 @@
     </div>
   </nav>
 
-  <main>
+  <main id="main-content" tabindex="-1">
 
   <!-- PROJETOS -->
   <section id="projetos" class="secao animar">
@@ -173,6 +174,10 @@
                 <span aria-hidden="true">Vídeos</span>
                 <span class="aquavolt-indicador" aria-hidden="true">⌄</span>
               </summary>
+
+              <p class="nota-acessibilidade">
+                Os arquivos de vídeo disponíveis não incluem legendas ou transcrições.
+              </p>
 
               <div class="links-projeto">
                 <a href="projetos/UPX Aquavolt/Gravando 2026-11-11 203123.mp4"
@@ -375,7 +380,7 @@
 
       <p>Desenvolvido com HTML, CSS e JavaScript</p>
 
-      <p>Versão 1.13.0</p>
+      <p>Versão 1.13.1</p>
 
     </div>
   </footer>
