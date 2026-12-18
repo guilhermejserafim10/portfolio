@@ -269,6 +269,14 @@ body {
   align-items: stretch;
 }
 
+.grid-projetos.projetos-lista {
+  align-items: start;
+}
+
+.grid-projetos.projetos-lista .card-projeto {
+  height: auto;
+}
+
 .card-projeto {
   padding: 22px;
   display: flex;
@@ -303,6 +311,114 @@ body {
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease;
+}
+
+.img-projeto.aquavolt-capa {
+  object-fit: contain;
+  background-color: #fff;
+}
+
+.aquavolt-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.img-projeto.aquavolt-imagem {
+  height: auto;
+  aspect-ratio: 1.5;
+}
+
+.img-projeto.aquavolt-imagem-vertical {
+  object-fit: contain;
+  background-color: #fff;
+}
+
+.aquavolt-opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.card-projeto .aquavolt-detalhes {
+  flex: 1 1 140px;
+  min-width: 140px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.aquavolt-detalhes[open] {
+  flex-basis: 100%;
+}
+
+.aquavolt-detalhes > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 40px;
+  box-sizing: border-box;
+  padding: 9px 13px;
+  background-color: #172554;
+  color: #bfdbfe;
+  border: 1px solid #3b82f6;
+  border-radius: 8px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.aquavolt-detalhes > summary::-webkit-details-marker {
+  display: none;
+}
+
+.aquavolt-detalhes > summary:hover {
+  background-color: #1d4ed8;
+  border-color: #60a5fa;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.aquavolt-detalhes > summary:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+.aquavolt-indicador {
+  font-size: 1.1rem;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.aquavolt-detalhes[open] .aquavolt-indicador {
+  transform: rotate(180deg);
+}
+
+.aquavolt-detalhes .links-projeto {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.aquavolt-detalhes .aquavolt-galeria {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.aquavolt-galeria figure {
+  margin: 0;
+}
+
+.aquavolt-galeria figcaption {
+  color: #e5e7eb;
+  line-height: 1.5;
 }
 
 .card-projeto:hover .img-projeto {
